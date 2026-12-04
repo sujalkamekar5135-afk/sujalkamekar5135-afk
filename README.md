@@ -1,13 +1,13 @@
 
 
 
-Hello World! 👋 I'm Sujal Kamekar
+Hello ! 👋 I'm Sujal Kamekar
 
 
 
 
 
-  📊 Data Analytics | 🎓 BCS Final Year @ SRTMUN | 💼 Open to Work
+  📊 Data Analytics | 🎓 BCS Final Year at SRTMUN | 💼 Open to Work
 
 
 
@@ -29,7 +29,7 @@ Hello World! 👋 I'm Sujal Kamekar
 - 🎓 Final Year **BCS (Data Analytics)** student at **SRTMUN University**
 - 📍 Based in Maharashtra, India
 - 🔍 Turning raw data into decisions that matter
-- 💼 Actively seeking **Data Analyst / Business Analyst** roles (Placement 2025)
+- 💼 Actively seeking **Data Analyst / Business Analyst** roles (Placement 2026)
 - 💬 Ask me about **Python, SQL, Power BI, Excel**
 
 ---
@@ -48,11 +48,10 @@ Hello World! 👋 I'm Sujal Kamekar
 
 ### 📌 Currently
 
-- 🔨 Building my **final year data analytics project**
-- 📖 Learning advanced **SQL & DAX** for Power BI dashboards
-- 🤖 Exploring ML fundamentals with **scikit-learn**
-- 🎯 Targeting **Data Analyst / Business Analyst** placements 2025
-
+- 📚 Learning advanced **SQL & DAX** for Power BI
+- 📊 Building beginner **data analytics projects**
+- 🎯 Targeting **Data Analyst** roles (Placement 2026)
+- 🔨 Exploring **Python & scikit-learn** basics
 ---
 
 ### 📊 GitHub Stats
